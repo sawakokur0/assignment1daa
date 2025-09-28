@@ -1,12 +1,12 @@
-package main.java.util;
+package util;
 
-import main.java.algorithms.MergeSort;
-import main.java.algorithms.QuickSort;
-import main.java.algorithms.DeterministicSelect;
-import main.java.closestpair.ClosestPair;
-import main.java.util.Metrics;
-import main.java.util.ArrayUtils;
-import main.java.closestpair.Point;
+import algorithms.MergeSort;
+import algorithms.QuickSort;
+import algorithms.DeterministicSelect;
+import closestpair.ClosestPair;
+import closestpair.Point;
+import util.Metrics;
+import util.ArrayUtils;
 
 public class MetricsCollector {
     public static void main(String[] args) {

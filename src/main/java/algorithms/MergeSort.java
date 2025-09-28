@@ -1,7 +1,7 @@
-package main.java.algorithms;
+package algorithms;
 
-import main.java.util.Metrics;
-import main.java.util.DepthTracker;
+import util.Metrics;
+import util.DepthTracker;
 
 public class MergeSort {
     private static final int INSERTION_SORT_CUTOFF = 16;

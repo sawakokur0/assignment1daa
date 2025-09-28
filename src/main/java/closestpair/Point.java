@@ -1,4 +1,4 @@
-package main.java.closestpair;
+package closestpair;
 
 public class Point implements Comparable<Point> {
     public final double x;

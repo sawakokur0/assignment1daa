@@ -1,8 +1,8 @@
-package main.java.algorithms;
+package algorithms;
 
-import main.java.util.Metrics;
-import main.java.util.DepthTracker;
-import main.java.util.ArrayUtils;
+import util.Metrics;
+import util.DepthTracker;
+import util.ArrayUtils;
 import java.util.Random;
 
 public class QuickSort {

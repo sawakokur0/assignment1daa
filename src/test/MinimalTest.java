@@ -1,11 +1,11 @@
 package test;
 
-import main.java.algorithms.QuickSort;
-import main.java.algorithms.DeterministicSelect;
-import main.java.closestpair.ClosestPair;
-import main.java.util.Metrics;
-import main.java.util.ArrayUtils;
-import main.java.closestpair.Point;
+import algorithms.QuickSort;
+import algorithms.DeterministicSelect;
+import closestpair.ClosestPair;
+import util.Metrics;
+import util.ArrayUtils;
+import closestpair.Point;
 import org.junit.jupiter.api.Test;
 import java.util.Arrays;
 import static org.junit.jupiter.api.Assertions.*;

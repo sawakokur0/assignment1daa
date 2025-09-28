@@ -1,8 +1,8 @@
-package main.java.closestpair;
+package closestpair;
 
-import main.java.util.Metrics;
-import main.java.util.DepthTracker;
-import main.java.closestpair.Point;
+import util.Metrics;
+import util.DepthTracker;
+import closestpair.Point;
 import java.util.Arrays;
 import java.util.Comparator;
 
